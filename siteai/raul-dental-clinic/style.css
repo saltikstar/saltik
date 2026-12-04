@@ -6,3 +6,12 @@
 
 /* 2026-12-04: simplified media cards and contact map slot */
 .kaspi-logo{width:44px;height:44px;object-fit:contain;align-self:flex-start}.promo-banner{display:block;width:100%;height:100%;line-height:0}.promo-banner img{width:100%;aspect-ratio:1;height:auto;object-fit:contain}.promo-banner:focus-visible{outline-offset:-4px}.promo-grid{align-items:start}.about-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px);padding:70px 0 35px}.about-layout .about-copy{display:flex;flex-direction:column;gap:20px;padding:0}.about-facade{overflow:hidden;border-radius:7px;background:var(--panel)}.about-facade img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.contact-map{min-width:0;min-height:320px;align-self:stretch;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;background:var(--panel);overflow:hidden}.map-fallback{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:28px}.map-fallback svg{width:36px;height:36px}.contact-map iframe{width:100%;height:100%;min-height:320px;border:0}.map-fallback p{font-size:14px}.promo-grid,.doctor-track{scrollbar-width:auto;touch-action:pan-x pan-y}@media(max-width:850px){.about-layout{grid-template-columns:1fr;padding:50px 0 30px;gap:24px}.contact-map{min-height:280px}.kaspi-logo{width:36px;height:36px}}
+/* Seven services: balanced rows, no orphan card. */
+.service-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:stretch}
+.service-grid>.service-card{grid-column:span 3;min-width:0}
+.service-grid>.service-card:nth-child(-n+3){grid-column:span 4}
+.service-grid>.service-card:nth-child(n+4) .service-body{padding:20px}
+.service-grid>.service-card:nth-child(n+4) .service-top h3{font-size:clamp(18px,1.6vw,22px);overflow-wrap:anywhere}
+.service-grid .service-body{min-width:0}
+@media(min-width:721px) and (max-width:1100px){.service-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.service-grid>.service-card:nth-child(-n+3){grid-column:span 2}.service-grid>.service-card:nth-child(n+4){grid-column:span 3}.service-grid>.service-card .service-body{padding:18px}.service-grid>.service-card .service-top h3{font-size:20px;overflow-wrap:anywhere}}
+@media(max-width:720px){.service-grid{grid-template-columns:minmax(0,1fr);gap:16px}.service-grid>.service-card:nth-child(n){grid-column:1}.service-grid>.service-card:nth-child(n) .service-body{padding:20px}.service-grid>.service-card:nth-child(n) .service-top h3{font-size:22px}}
