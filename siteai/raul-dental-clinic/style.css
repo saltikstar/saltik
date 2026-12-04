@@ -13,5 +13,7 @@
 .service-grid>.service-card:nth-child(n+4) .service-body{padding:20px}
 .service-grid>.service-card:nth-child(n+4) .service-top h3{font-size:clamp(18px,1.6vw,22px);overflow-wrap:anywhere}
 .service-grid .service-body{min-width:0}
-@media(min-width:721px) and (max-width:1100px){.service-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.service-grid>.service-card:nth-child(-n+3){grid-column:span 2}.service-grid>.service-card:nth-child(n+4){grid-column:span 3}.service-grid>.service-card .service-body{padding:18px}.service-grid>.service-card .service-top h3{font-size:20px;overflow-wrap:anywhere}}
-@media(max-width:720px){.service-grid{grid-template-columns:minmax(0,1fr);gap:16px}.service-grid>.service-card:nth-child(n){grid-column:1}.service-grid>.service-card:nth-child(n) .service-body{padding:20px}.service-grid>.service-card:nth-child(n) .service-top h3{font-size:22px}}
+
+/* Services: one swipeable row on tablets and phones. */
+@media(max-width:1100px){.service-grid{grid-template-columns:none;grid-template-rows:auto;grid-auto-flow:column;grid-auto-columns:minmax(0,calc((100% - 36px)/2.35));gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-color:var(--mutedgold) var(--panel);padding:4px 0 16px;min-width:0;touch-action:pan-x pan-y}.service-grid>.service-card:nth-child(n){grid-column:auto;grid-row:1;scroll-snap-align:start;min-width:0}.service-grid>.service-card:nth-child(n) .service-body{padding:20px}.service-grid>.service-card:nth-child(n) .service-top h3{font-size:20px;overflow-wrap:anywhere}}
+@media(max-width:720px){.service-grid{grid-auto-columns:85%;gap:12px}.service-grid>.service-card:nth-child(n) .service-top h3{font-size:22px}}
