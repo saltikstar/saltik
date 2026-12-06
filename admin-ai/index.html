@@ -106,7 +106,7 @@
     .hero-lead strong{color:#fff;font-weight:600}
     .hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
     .hero-proof{display:flex;align-items:center;gap:16px;margin-top:35px;color:#C5D4C8;font-size:18px}
-    .proof-avatars{display:flex;padding-left:5px}
+    .proof-avatars{display:flex;padding-left:0}
     .proof-avatars img{width:31px;height:31px;margin-left:-5px;border:2px solid var(--dark);border-radius:50%;object-fit:cover}
     .proof-avatars span{width:40px;height:40px;margin-left:-5px;display:grid;place-items:center;border:2px solid var(--dark);border-radius:50%;background:var(--lime);color:var(--ink);font-size:18px;font-weight:700}
     .proof-copy b{display:block;color:#fff;font-size:18px;font-weight:600}
@@ -371,7 +371,7 @@
       .step{min-height:0}
       .step-num{margin-bottom:22px}
       .work-grid{grid-template-columns:repeat(2,1fr)}
-      .work-card:last-child{display:none}
+      .work-card:last-child{display:block}
       .about-grid{gap:42px}
       .about-photo{width:min(80%,430px);margin:0 auto}
       .about-copy{order:-1}
@@ -440,7 +440,7 @@
       .edit-flow-link{width:3px;height:20px;justify-self:center}
       .edit-flow-link i{left:-4px;top:0;animation:flowDown 2.5s ease-in-out infinite}
       .edit-flow-link:nth-of-type(2) i{animation-delay:1.2s}
-      .setup-grid{grid-template-columns:1fr 1fr}
+      .setup-grid{grid-template-columns:1fr}
       .setup-item{min-height:218px;padding:18px 15px}
       .setup-num{margin-bottom:22px}
       .setup-item h3{font-size:18px}
@@ -467,6 +467,27 @@
       .form-card{padding:21px 17px}
       .footer-inner{align-items:flex-start;flex-direction:column}
       .footer-links{gap:12px}
+    }
+    @media(max-width:560px){
+      /* Mobile hero: stack the website preview and AI chat instead of layering them. */
+      .visual{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:100%;min-height:0;margin:0;padding:0 0 10px}
+      .visual-glow,.orbit,.orbit-dot{display:none}
+      .browser-card,.phone-card{position:relative;inset:auto;width:100%;max-width:none;margin:0;transform:none}
+      .browser-card{order:1}
+      .phone-card{order:2}
+      .phone-inner{min-height:0}
+      .visual-caption{position:static;align-self:center;margin-top:2px}
+      .mock-nav{align-items:flex-start}
+      .mock-nav>span:last-child{max-width:58%;text-align:right;white-space:normal;line-height:1.25}
+      .browser-url{min-width:0;max-width:58vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .mock-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .mock-item{min-width:0}
+      .mock-item-top span:first-child{min-width:0;overflow-wrap:anywhere}
+    }
+    @media(max-width:380px){
+      .changes-grid{grid-template-columns:1fr}
+      .setup-grid{grid-template-columns:1fr}
+      .hero-proof{align-items:flex-start}
     }
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -528,7 +549,7 @@
           </div>
           <div class="hero-proof">
             <div class="proof-avatars" aria-hidden="true">
-              <img src="/assets_v12/review-amina.jpg" alt="">
+              
               <span>10+</span>
             </div>
             <div class="proof-copy"><b>10+ лет в веб-разработке</b><span>Сайт с маркетинговой и SEO-основой</span></div>
