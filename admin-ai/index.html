@@ -496,6 +496,35 @@
       .about-flow i{flex:none;width:3px;min-width:3px;height:14px;margin-left:8px;background:linear-gradient(180deg,var(--lime),var(--blue))}
       .about-flow i:after{left:-4px;top:0;animation:flowDown 3.4s ease-in-out infinite}
     }
+    @media(max-width:560px){
+      /* Mobile type scale: body copy stays readable; supporting labels take less space. */
+      .eyebrow{font-size:12px;letter-spacing:.04em}
+      .hero-lead,.section-intro,.pain-copy p,.about-copy p,.contact-copy p{font-size:16px;line-height:1.5}
+      .hero-proof,.proof-copy span{font-size:14px}
+      .proof-copy b{font-size:16px}
+      .button{font-size:16px}
+      .browser-url,.mock-nav,.mock-logo,.mock-item-top{font-size:14px}
+      .mock-kicker,.mock-hero small,.chat-label,.phone-top small,.chat-bubble em,.visual-caption{font-size:12px}
+      .mock-hero b{font-size:18px}
+      .mock-item .price{font-size:16px}
+      .price-old{font-size:12px}
+      .chat-bubble,.ai-answer{font-size:14px;line-height:1.4}
+      .chat-input{font-size:14px}
+      .ticker span{font-size:14px}
+      .kicker{font-size:12px;letter-spacing:.07em}
+      .flow-caption,.steps-foot,.work-note,.form-note,.footer small{font-size:12px}
+      .flow-row,.edit-flow-step>span:last-child,.tech-row p,.change p,.setup-item p,.step p,.work-body p,.faq-list details p{font-size:14px;line-height:1.45}
+      .flow-note,.scope-note{font-size:14px}
+      .edit-flow-step strong,.change h3,.setup-item h3,.step h3,.work-body h3,.faq-list summary,.form-card h3{font-size:16px}
+      .setup-num,.tech-tags span,.work-label,.about-meta span,.about-stamp,.review-person a{font-size:12px}
+      .review blockquote{font-size:16px;line-height:1.5}
+      .review-person strong,.review-person span{font-size:14px}
+      .about-flow span{font-size:14px}
+      .field label{font-size:14px}
+      .field input{font-size:16px}
+      .form-card>p,.contact-proof{font-size:14px}
+      .footer-links{font-size:14px}
+    }
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
     }
