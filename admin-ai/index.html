@@ -129,13 +129,16 @@
     .mock-hero small{display:block;margin-top:9px;color:#E3EDE3;font-size:18px}
     .mock-cards{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
     .mock-item{min-height:104px;padding:13px;border:1px solid #D8DED5;border-radius:10px;background:#fff}
+    .mock-product{display:flex;align-items:center;gap:10px;margin-top:8px}
+    .mock-product img{width:58px;height:58px;flex:none;object-fit:cover;border-radius:8px}
+    .mock-product .price{margin:0}
     .mock-item-top{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#405646;font-size:18px;line-height:1.3}
     .mock-item .price{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:13px;font-size:18px;font-weight:700;letter-spacing:-.02em}
     .mock-item .price span{color:#1D6487;animation:priceShine 4.8s ease-in-out infinite}
     .price-old{color:#a8abb4;font-size:18px;text-decoration:line-through;margin-right:4px;animation:oldPrice 4.8s ease-in-out infinite}
     @keyframes priceShine{0%,100%{background:transparent;box-shadow:none}48%,66%{background:var(--lime);box-shadow:0 0 0 4px var(--lime);border-radius:3px}}
     @keyframes oldPrice{0%,40%{opacity:1}50%,72%{opacity:.35}82%,100%{opacity:1}}
-    .mock-item:nth-child(2){animation:newCard 6s ease-in-out infinite}
+    .mock-item:first-child{animation:newCard 6s ease-in-out infinite}
     @keyframes newCard{0%,10%{transform:translateY(8px);opacity:.55}20%,78%{transform:translateY(0);opacity:1}90%,100%{transform:translateY(8px);opacity:.55}}
     .phone-card{position:absolute;z-index:4;left:-2%;top:23%;width:min(48%,300px);padding:10px;border:1px solid rgba(255,255,255,.3);border-radius:27px;background:#0C2F1B;box-shadow:0 24px 70px rgba(0,0,0,.4);transform:rotate(-4deg)}
     .phone-inner{min-height:360px;padding:18px 16px 16px;border-radius:19px;background:#FBFAF6;color:var(--ink)}
@@ -245,11 +248,13 @@
     .reviews-section{background:var(--lime-pale);overflow:hidden}
     .reviews-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px}
     .reviews-top .section-head{margin:0}
-    .reviews-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
-    .review{min-height:254px;padding:21px;border:1px solid #e0e3ea;border-radius:17px;background:#fff;display:flex;flex-direction:column;justify-content:space-between}
+    .reviews-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .review{min-height:0;padding:24px;border:1px solid #e0e3ea;border-radius:17px;background:#fff;display:flex;flex-direction:column;justify-content:space-between}
     .quote-mark{color:var(--blue);font-size:42px;line-height:.7;font-family:Georgia,serif}
     .review blockquote{margin:17px 0 24px;font-size:18px;font-weight:500;line-height:1.55;letter-spacing:-.015em}
     .review-person{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:13px;border-top:1px solid #edf0f4}
+    .review-person-main{display:flex;align-items:center;gap:12px;min-width:0}
+    .review-person img{width:52px;height:52px;flex:none;border-radius:50%;object-fit:cover;background:#edf0f4}
     .review-person strong{display:block;font-size:18px}
     .review-person span{display:block;margin-top:3px;color:var(--muted);font-size:18px}
     .review-person a{color:#1D6487;font-size:18px;white-space:nowrap}
@@ -598,11 +603,11 @@
           <div class="browser-card">
             <div class="browser-head"><i class="browser-dot"></i><i class="browser-dot"></i><i class="browser-dot"></i><span class="browser-url">ваш-сайт.kz / услуги</span></div>
             <div class="mock-site">
-              <div class="mock-nav"><span class="mock-logo">ВАШ БИЗНЕС</span><span>Услуги&nbsp;&nbsp; О нас&nbsp;&nbsp; Контакты</span></div>
-              <div class="mock-hero"><span class="mock-kicker">Сайт для клиентов</span><b>Услуги и цены — всегда актуальны</b><small>Обновление по вашему запросу</small></div>
+              <div class="mock-nav"><span class="mock-logo">SAQ DELIVERY</span><span>Сеты&nbsp;&nbsp; Меню&nbsp;&nbsp; Контакты</span></div>
+              <div class="mock-hero"><span class="mock-kicker">Доставка еды</span><b>Сеты для компании и семьи</b><small>Доставка по Петропавловску</small></div>
               <div class="mock-cards">
-                <div class="mock-item"><div class="mock-item-top"><span>Консультация</span><span>↗</span></div><b class="price"><del class="price-old">12 000 ₸</del><span>15 000 ₸</span></b></div>
-                <div class="mock-item"><div class="mock-item-top"><span>Новый проект</span><span>↗</span></div><b class="price">Фото · описание</b></div>
+                <div class="mock-item"><div class="mock-item-top"><span>Сет из шашлыков</span><span>↗</span></div><div class="mock-product"><img src="/admin-ai/assets/saq-delivery-food.webp" alt="Сет из шашлыков SAQ Delivery" loading="lazy" decoding="async"><b class="price"><span>20 500 ₸</span></b></div></div>
+                <div class="mock-item"><div class="mock-item-top"><span>Сет Томирис</span><span>↗</span></div><b class="price">25 500 ₸</b></div>
               </div>
             </div>
           </div>
@@ -610,14 +615,13 @@
             <div class="phone-inner">
               <div class="phone-top"><div class="chat-avatar">AI</div><div><b>Ваш ИИ-ассистент</b><small>чат с телефона</small></div></div>
               <div class="chat-label">СЕГОДНЯ, 14:32</div>
-              <div class="chat-bubble">Поменяй цену консультации на 15 000 ₸<em>отправлено</em></div>
-              <div class="ai-answer">Готово. Новая цена показана в примере сайта. <b>Проверьте правку</b> перед публикацией.</div>
+              <div class="chat-bubble">Добавь в каталог сет из шашлыков с этим фото<em>отправлено</em></div>
+              <div class="ai-answer">Готово. Сет добавлен в пример каталога. <b>Проверьте правку</b> перед публикацией.</div>
               <div class="chat-input"><span>Написать сообщение…</span><span class="chat-send">↑</span></div>
             </div>
           </div>
           <div class="float-chip chip-two"><span class="chip-check">✓</span> Вы проверяете изменения</div>
           <span class="orbit-dot"></span>
-          <div class="visual-caption">Сценарий обновления · визуальный пример</div>
         </div>
       </div>
     </section>
@@ -776,23 +780,22 @@
         </div>
         <div class="reviews-grid">
           <article class="review reveal">
-            <div><span class="quote-mark">“</span><blockquote>Работать с Салтанат — одно удовольствие. Она моментально понимает задачу и делает даже сильнее, чем мы представляли.</blockquote></div>
-            <div class="review-person"><div><strong>Динмухаммед Бекенов</strong><span>Маркетолог</span></div><a href="https://t.me/BekenovD" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+            <div><span class="quote-mark">“</span><blockquote>Работать с Салтанат — одно удовольствие. Она моментально понимает задачу, не заставляет по дважды объяснять ТЗ и в итоге делает даже сильнее, чем мы представляли.<br><br>Отдельно хочу отметить её ответственность: если Салтанат называет дедлайн, она не просто укладывается в него, а часто делает всё даже раньше срока. Мы полностью доверяем ей наши проекты.</blockquote></div>
+            <div class="review-person"><div class="review-person-main"><img src="https://saltik.sito.kz/marketing/assets/review-dinmukhammed.webp" alt="Динмухаммед Бекенов" loading="lazy" decoding="async"><div><strong>Динмухаммед Бекенов</strong><span>Маркетолог</span></div></div><a href="https://t.me/BekenovD" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
           </article>
           <article class="review reveal">
-            <div><span class="quote-mark">“</span><blockquote>Продумывает структуру и делает технически устойчивый сайт, который нормально работает после запуска.</blockquote></div>
-            <div class="review-person"><div><strong>Александр Ткачёв</strong><span>Маркетолог</span></div><a href="https://t.me/aleks_tkachev" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+            <div><span class="quote-mark">“</span><blockquote>Салтанат — без преувеличения лучший разработчик, с которым я работал за всё время. Она не просто собирает сайт, а продумывает структуру и делает технически устойчивый продукт, который нормально работает после запуска.<br><br>Если возникает технический вопрос или что-то нужно поправить, Салтанат быстро включается и решает проблему. С ней можно работать спокойно и не переживать, что сайт развалится после запуска.</blockquote></div>
+            <div class="review-person"><div class="review-person-main"><img src="https://saltik.sito.kz/marketing/assets/review-aleksandr.webp" alt="Александр Ткачёв" loading="lazy" decoding="async"><div><strong>Александр Ткачёв</strong><span>Маркетолог</span></div></div><a href="https://t.me/aleks_tkachev" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
           </article>
           <article class="review reveal">
-            <div><span class="quote-mark">“</span><blockquote>Работаю с тобой уже более 6 лет и полностью доверяю: всё делаешь на высоком уровне.</blockquote></div>
-            <div class="review-person"><div><strong>Фархад Алтынсарұлы</strong><span>Маркетолог</span></div><a href="https://t.me/Farkhad_Altynsaryuly" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+            <div><span class="quote-mark">“</span><blockquote>Работаю с тобой уже более 6 лет и полностью доверяю: всё делаешь на высоком уровне и понимаешь меня с полуслова.<br><br>С тобой приятно работать, и планирую продолжать наше сотрудничество в новых проектах.</blockquote></div>
+            <div class="review-person"><div class="review-person-main"><img src="https://saltik.sito.kz/marketing/assets/review-farhad.webp" alt="Фархад Алтынсарұлы" loading="lazy" decoding="async"><div><strong>Фархад Алтынсарұлы</strong><span>Маркетолог</span></div></div><a href="https://t.me/Farkhad_Altynsaryuly" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
           </article>
           <article class="review reveal">
-            <div><span class="quote-mark">“</span><blockquote>Всегда получается именно то, что я представляла, а иногда даже лучше.</blockquote></div>
-            <div class="review-person"><div><strong>Амина</strong><span>Маркетолог</span></div><a href="https://t.me/mj_amina" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+            <div><span class="quote-mark">“</span><blockquote>Хочу поделиться своим впечатлением о работе с Салтанат. Мы работаем вместе уже около 4 лет, и за это время она стала человеком, к которому я всегда могу обратиться со своими идеями.<br><br>Самое главное для меня — она действительно понимает, что я хочу, даже когда я не могу нормально объяснить задумку 😁 Всегда получается именно то, что я представляла, а иногда даже лучше.<br><br>Сайты получаются красивыми, удобными и, самое главное, всё работает так, как нужно. Очень ценю её подход к работе, внимательность и то, что всегда можно спокойно обсудить любые идеи и найти лучшее решение.</blockquote></div>
+            <div class="review-person"><div class="review-person-main"><img src="https://saltik.sito.kz/assets_v12/review-amina.jpg" alt="Амина" loading="lazy" decoding="async"><div><strong>Амина</strong><span>Маркетолог</span></div></div><a href="https://t.me/mj_amina" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
           </article>
         </div>
-        <a class="reviews-more reveal" href="/marketing/#reviews">Посмотреть все отзывы <span>↗</span></a>
       </div>
     </section>
 
