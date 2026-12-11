@@ -2,3 +2,6 @@
 
 /* Vector interface icons */
 .ui-icon{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex-shrink:0;pointer-events:none}.btn .ui-icon{width:20px;height:20px}.more .ui-icon{width:18px;height:18px}.doctor-link .ui-icon{width:16px;height:16px}.floating .ui-icon{width:26px;height:26px;vertical-align:0}.close{display:grid;place-items:center;color:var(--ink)}.close .ui-icon{width:22px;height:22px;vertical-align:0}.quote{display:inline-flex;align-items:center;line-height:1}.quote-icon{width:30px;height:30px;stroke-width:1.35;transform:rotate(180deg);pointer-events:none}
+
+/* Real Riverside doctor portraits */
+.hero-photo>img,.doctor-photo img,.founder .doctor-photo img,.modal-photo{object-position:center 28%}.founder .doctor-photo{aspect-ratio:4/4.6;max-height:460px}.modal-photo{height:300px;object-fit:cover}
